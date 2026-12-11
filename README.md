@@ -1,4 +1,21 @@
-# Cookbook
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cookbook">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">Cookbook</h3>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cookbook"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=cookbook"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=cookbook"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cookbook"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 Recipes for agent skills that give your coding agent the context your team already has: the PRs, decisions, tickets, threads, and incidents behind the code. Each one is a single `SKILL.md` on the open [Agent Skills](https://agentskills.io) spec, so the same file works in Claude Code, Codex, Devin, Factory, Grok Build, or your own harness. They are short on purpose. They say when to reach for Unblocked and what good output looks like, and leave the rest to the model.
 
@@ -61,7 +78,7 @@ For a remote MCP client without the CLI, send your token as a header:
 }
 ```
 
-The same calls are available over REST at `POST https://getunblocked.com/api/v1/context/research` and its siblings, if your plan includes the Context API. See the [Unblocked docs](https://docs.getunblocked.com) for tokens and setup per agent.
+The same calls are available over REST at `POST https://getunblocked.com/api/v1/context/research` and its siblings, if your plan includes the Context API. See the [Unblocked docs](https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cookbook) for tokens and setup per agent.
 
 ## License
 
